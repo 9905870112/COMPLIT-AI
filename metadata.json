@@ -1,0 +1,5 @@
+{
+  "name": "Kitti - Krishna's AI Companion",
+  "description": "A sweet, feminine AI companion for Krishna Kumar, featuring real-time voice interaction and proactive care.",
+  "requestFramePermissions": ["microphone"]
+}
